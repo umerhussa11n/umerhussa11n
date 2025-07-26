@@ -32,14 +32,15 @@ I am a passionate software engineer specializing in **React**, **Node.js**, and 
 - React Developer
 - CMS Architect
 - Software Engineer
+- Manage People
 
 ---
 
 ### 🏏 Hobbies & Interests
 
-- Cricket
-- Running
-- Squash
+- Cricket (Last Man Stands, Ringer)
+- Hiking (Not a fan of 3 peak challenge)
+- Bedminton - (Crossfire Intermediate Level)
 
 ---
 
