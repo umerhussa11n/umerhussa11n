@@ -1,6 +1,6 @@
 # Hi, I'm Umer Hussain 👋
 
-## React & Node Developer | AWS Expert
+## React, Node, AWS, SQL, Postgres
 
 [![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://reactjs.org/)
 [![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=FF9900)](https://aws.amazon.com/)
