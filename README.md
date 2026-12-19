@@ -15,7 +15,7 @@
 
 ### 👨‍💻 About Me
 
-Hands-on **Solution Architect** and **Technical Lead** with **13+ years of experience** architecting enterprise applications, modernizing legacy platforms, and building **AI Agentic Workflows** that elevate developer experience and accelerate delivery.
+Hands-on **Solution Architect** and **Technical Lead** with **14+ years of experience** architecting enterprise applications, modernizing legacy platforms, and building **AI Agentic Workflows** that elevate developer experience and accelerate delivery.
 
 I specialize in owning end-to-end technical architecture, establishing engineering standards, and leading high-performing teams across organizations including **Shell Energy**, **Lean Automation**, **Hurtigruten Group**, **Foxtons**, **The FA & RFU**, and the **University of Greenwich**.
 
