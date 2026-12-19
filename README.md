@@ -10,7 +10,7 @@
 
 ### 👨‍💻 About Me
 
-I am a passionate software engineer specializing in **React**, **Node.js**, and **AWS** solutions. With hands-on experience as a Technical Lead, React Developer, CMS Architect, and Software Engineer, I thrive on building robust, scalable digital products and leading high-performing teams.
+I am a passionate software engineer and Architect specializing in **React**, **Node.js**, and **AWS** solutions. With hands-on experience as a Technical Lead, React Developer, CMS Architect, and Software Engineer, I thrive on building robust, scalable digital products and leading high-performing teams.
 
 ---
 
